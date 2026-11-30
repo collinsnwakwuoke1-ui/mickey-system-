@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mickey-system-link-technologies-ltd.vercel.app/sitemap.xml
