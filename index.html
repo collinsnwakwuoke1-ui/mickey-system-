@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mickey System Link Technologies LTD | Laptops, Repairs & Support</title>
+<meta name="description" content="Buy, configure and repair laptops with Mickey System Link Technologies LTD. Explore laptop options, understand the repair process and send an enquiry." />
+<meta name="theme-color" content="#0B0F14" />
+<meta property="og:title" content="Mickey System Link Technologies LTD" />
+<meta property="og:description" content="Every great machine starts here. Laptops sold, configured and repaired." />
+<meta name="robots" content="index,follow" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{
+  color-scheme:dark light;
+  /* Chapter palettes: fixed on purpose, each chapter owns its colors */
+  --mid:#0B0F14;--mid-t:#E8EDF2;--green:#3DF5A8;--orange:#FF5A36;
+  --cream:#F4F1EA;--ink:#111111;--red:#FF4D2E;--blue:#2E5BFF;
+  --navy:#0A1F3C;--line:#EAF2FF;--yel:#FFD23F;
+  --r:16px;--s:8px;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+body{background:var(--mid);color:var(--mid-t);font:400 1rem/1.6 Inter,system-ui,sans-serif;transition:background .4s}
+h1,h2{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(2.5rem,9vw,5.5rem)}h2{font-size:clamp(2rem,7vw,4rem)}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:calc(var(--s)*2)}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;transition:opacity .35s}
+main{position:relative;z-index:1}
+section{padding:calc(var(--s)*12) calc(var(--s)*3)}
+.pin{height:calc(var(--h)*1vh);padding:0}
+.stick{position:sticky;top:0;height:100svh;padding:calc(var(--s)*10) calc(var(--s)*3) 0;max-width:1100px;margin:auto}
+.stick p{max-width:32ch;margin-top:calc(var(--s)*2)}
+.scr{min-height:100svh;display:flex;flex-direction:column;justify-content:center;max-width:none}
+.scr>*{max-width:1100px;width:100%;margin-inline:auto}
+.mid{color:var(--mid-t)}.pop{background:var(--cream);color:var(--ink)}.blue{color:var(--line)}
+.blue.scr{background:var(--navy);background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:32px 32px}
+.mid.scr{background:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 calc(var(--s)*3);border-radius:999px;font-weight:600;text-decoration:none;color:var(--ink)}
+.btn.g{background:var(--green)}.btn.o{background:var(--orange)}.btn.big{min-height:56px;font-size:1.1rem;margin-top:calc(var(--s)*4);width:fit-content}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+#bar{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:var(--s);padding:calc(env(safe-area-inset-top,0px) + 8px) 16px 8px;background:#0B0F14e6;backdrop-filter:blur(12px);transform:translateY(-110%);transition:transform .3s}
+#bar.show{transform:none}#bar nav{display:flex;gap:var(--s)}#bar b{font-family:"Space Grotesk";font-size:.95rem}
+.glitch{position:relative}
+.glitch::before,.glitch::after{content:attr(data-t);position:absolute;inset:0;pointer-events:none}
+.glitch::before{color:var(--red);animation:g1 2.4s infinite steps(1)}.glitch::after{color:var(--blue);animation:g2 2.4s infinite steps(1)}
+@keyframes g1{0%,88%{transform:none;opacity:0}90%{transform:translate(-4px,2px);opacity:.8;clip-path:inset(10% 0 55% 0)}94%{transform:translate(3px,-2px);clip-path:inset(60% 0 5% 0)}}
+@keyframes g2{0%,90%{transform:none;opacity:0}92%{transform:translate(4px,0);opacity:.8;clip-path:inset(40% 0 30% 0)}96%{transform:translate(-3px,1px)}}
+.pop p.lead{font-size:1.15rem;max-width:36ch;margin-top:calc(var(--s)*3)}
+#plist{list-style:none;padding:0;margin-top:calc(var(--s)*3);display:grid;gap:var(--s)}
+#plist li{opacity:.4;transition:opacity .2s,color .2s}#plist li.on{opacity:1;color:var(--yel)}
+#plist li::before{content:"→ "}
+.cards{display:grid;gap:calc(var(--s)*2);grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:calc(var(--s)*5)}
+.card{border:1px solid #ffffff1f;border-radius:var(--r);padding:calc(var(--s)*3);background:#ffffff08}
+.card .ph{aspect-ratio:16/10;border-radius:12px;background:linear-gradient(135deg,#1c2633,#0f141b);margin-bottom:calc(var(--s)*2);display:grid;place-items:center;font-size:.8rem;opacity:.7}
+.card h3{font-family:"Space Grotesk";font-size:1.25rem}.card .tag{color:var(--green);font-size:.85rem}
+.steps{list-style:none;padding:0;display:grid;gap:calc(var(--s)*2);grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:calc(var(--s)*5)}
+.steps li{background:#fff;border:2px solid var(--ink);border-radius:var(--r);padding:calc(var(--s)*3);box-shadow:6px 6px 0 var(--ink);font-weight:600}
+.steps b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;margin-bottom:var(--s)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:calc(var(--s)*3);margin-top:calc(var(--s)*5)}
+.stats strong{display:block;font-family:"JetBrains Mono";font-size:2.5rem;color:var(--yel)}
+blockquote{margin-top:calc(var(--s)*6);font-size:1.25rem;max-width:40ch;border-left:3px solid var(--yel);padding-left:calc(var(--s)*2)}
+.end .stick{display:flex;flex-direction:column;align-items:center;text-align:center}
+.end .row{display:flex;flex-wrap:wrap;gap:calc(var(--s)*2);justify-content:center}
+footer{background:var(--mid);padding:calc(var(--s)*4) calc(var(--s)*3);font-size:.85rem;opacity:.7;text-align:center}
+
+/* Advanced visual layer */
+:root{--mint:#3DF5A8;--muted:#9AA7B5;--panel:#111923;--stroke:#ffffff20}
+body{overflow-x:hidden}
+#bar{transform:translateY(-110%);padding:12px clamp(16px,4vw,56px);min-height:76px}
+#bar.show{transform:none}
+#bar .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font:700 14px "Space Grotesk";line-height:1.05}
+.brand small{display:block;color:#82909e;font:500 9px "JetBrains Mono";letter-spacing:.16em;margin-top:5px}
+.brand-mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--mint);border-radius:10px;color:var(--mint);font:700 19px "Space Grotesk"}
+#bar nav{align-items:center;gap:clamp(14px,2.5vw,34px)}
+#bar nav a:not(.nav-cta){color:#c8d0d8;text-decoration:none;font-size:13px}
+#bar nav a:hover{color:var(--mint)}
+#bar .nav-cta{display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--mint);color:#06110c;border-radius:30px;text-decoration:none;font-weight:700;font-size:13px}
+.menu-toggle{display:none;background:none;border:1px solid var(--stroke);color:white;border-radius:9px;padding:8px 12px;font-size:18px}
+.pin .stick{max-width:1200px;padding-inline:clamp(24px,7vw,110px)}
+#hook .stick{justify-content:center;display:flex;flex-direction:column}
+#hook .eyebrow{color:var(--mint);font:500 11px "JetBrains Mono";letter-spacing:.2em}
+.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint);margin-right:9px}
+.hero-title{max-width:950px;font-size:clamp(3.3rem,9.2vw,8.5rem);letter-spacing:-.075em;line-height:.91}
+.hero-title em{display:block;color:var(--mint);font-style:normal}
+.hero-copy{max-width:460px!important;color:#aab5c1;font-size:clamp(1rem,1.5vw,1.2rem);margin-top:28px!important}
+.hero-actions{display:flex;align-items:center;gap:28px;margin-top:30px}
+.hero-actions .btn{margin:0}
+.text-link{color:#e7edf2;text-decoration:none;font-size:14px}
+.text-link span{color:var(--mint);margin-left:8px}
+.hero-meta{display:flex;justify-content:space-between;max-width:100%!important;color:#65717e;font-size:10px;letter-spacing:.12em;margin-top:auto!important;padding-top:60px}
+.chapter-label{font:500 10px "JetBrains Mono";letter-spacing:.16em;opacity:.62;margin-bottom:30px}
+.scr{padding:clamp(76px,10vw,130px) clamp(24px,7vw,110px)}
+.scr>*{max-width:1200px}
+#pain .lead{max-width:520px}
+.problem-grid{display:flex;flex-wrap:wrap;gap:12px;margin-top:54px}
+.problem-grid span{border:1px solid #16161635;border-radius:30px;padding:10px 15px;font:500 10px "JetBrains Mono";letter-spacing:.06em}
+.parts-copy{color:#b7c5d3;max-width:420px!important;margin-top:18px!important}
+#plist{margin-top:36px;max-width:360px}
+#plist li{padding:8px 0;border-bottom:1px solid #ffffff1b;font-size:13px}
+#buy{background:#0e141b}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:32px}
+.section-aside{max-width:340px;color:#8f9ba8;font-size:14px}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.filter{border:1px solid #ffffff30;background:transparent;color:#aab5c1;padding:10px 16px;border-radius:30px;font:500 12px Inter;cursor:pointer}
+.filter.active,.filter:hover{background:var(--mint);border-color:var(--mint);color:#06110c}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{padding:14px;border-color:#ffffff1b;background:#ffffff06;transition:transform .3s,border-color .3s,background .3s}
+.card:hover{transform:translateY(-7px);border-color:#3df5a86b;background:#ffffff0c}
+.card .ph{opacity:1}
+.product-visual{height:auto;aspect-ratio:1.55;position:relative;overflow:hidden;text-align:left;padding:24px!important;background:radial-gradient(ellipse at 50% 75%,#385448,#111923 65%)!important}
+.product-visual:before{content:"";position:absolute;width:70%;height:57%;left:15%;top:20%;border:7px solid #a8b5bf;border-bottom-width:12px;border-radius:9px;background:linear-gradient(145deg,#1b2a34,#070c10);transform:perspective(500px) rotateX(5deg);box-shadow:0 18px 30px #0009}
+.product-visual:after{content:"";position:absolute;left:9%;right:9%;bottom:13%;height:8px;border-radius:50%;background:#b4c1ca;box-shadow:0 7px 20px #000b}
+.product-visual span{position:relative;z-index:1;font:700 clamp(3rem,6vw,5rem) "Space Grotesk";color:#ffffff16}
+.product-visual small{position:absolute;z-index:2;left:24px;bottom:18px;color:#c5d1d9;font:9px "JetBrains Mono";letter-spacing:.12em}
+.visual-two{background:radial-gradient(ellipse at 50% 75%,#354a64,#111923 65%)!important}
+.visual-three{background:radial-gradient(ellipse at 50% 75%,#5b4935,#111923 65%)!important}
+.inch{font-size:.5em}
+.card .tag{display:block;margin:20px 0 8px;font:10px "JetBrains Mono";letter-spacing:.1em}
+.card h3{font-size:22px}
+.card p{color:#a4b0bc;font-size:13px;min-height:62px}
+.card-action{display:flex;justify-content:space-between;width:100%;border:0;border-top:1px solid #ffffff20;background:none;color:var(--mint);padding:15px 0 4px;margin-top:14px;text-align:left;font:600 12px Inter;cursor:pointer}
+.disclaimer{color:#788593;font-size:11px;margin-top:22px!important}
+#repair{background:var(--cream)}
+#repair .section-aside{color:#575757}
+#repair .eyebrow{color:#5d665f}
+#repair .steps{grid-template-columns:repeat(3,1fr)}
+.steps li{box-shadow:5px 5px 0 #111;border-radius:5px;padding:24px;min-height:205px}
+.steps b{background:#101b18;color:var(--mint);font:600 12px "JetBrains Mono";width:38px;height:38px}
+.steps strong{font:700 18px "Space Grotesk"}
+.steps small{display:block;font:400 13px/1.55 Inter;color:#606060;margin-top:12px}
+#repair .btn{border:0;cursor:pointer}
+#proof{background-color:#0b1e37}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+.values-grid article{border:1px solid #ffffff2a;padding:24px;min-height:190px;background:#ffffff08}
+.values-grid article>span{font:11px "JetBrains Mono";color:var(--mint)}
+.values-grid h3{font:600 21px "Space Grotesk";margin:30px 0 10px}
+.values-grid p{font-size:13px;color:#b1c0d0}
+.proof-note{font-size:9px;color:#9baec4;margin-top:36px;letter-spacing:.1em}
+.end .stick{padding-inline:24px}
+.end h2{max-width:850px}
+.end .stick>p:not(.eyebrow){color:#9eabb8;max-width:440px;margin:20px auto}
+.end .row{margin-top:28px}
+.end .btn,.contact-section .btn{border:0;cursor:pointer}
+.contact-section{background:#111923;padding:90px clamp(24px,7vw,110px)}
+.business-contact{max-width:1200px;margin:38px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.business-contact a,.business-contact div{display:block;padding:20px;border:1px solid #ffffff20;border-radius:14px;color:#f4f7f9;text-decoration:none;background:#ffffff06}
+.business-contact small{display:block;color:#91a0ae;font:10px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:9px}
+.business-contact strong{font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:700px){.business-contact{grid-template-columns:1fr}}
+.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;max-width:1200px;margin:auto}
+.contact-inner h2{font-size:clamp(2.8rem,7vw,5.5rem)}
+.contact-inner p:not(.eyebrow){max-width:420px;color:#a6b2bf;margin-top:16px}
+footer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px clamp(20px,5vw,64px);opacity:1;color:#84909c}
+.footer-brand{display:flex;align-items:center;gap:12px;color:#e8edf2;text-align:left}
+.footer-brand strong,.footer-brand small{display:block}
+.footer-brand strong{font:600 10px "JetBrains Mono";letter-spacing:.06em}
+.footer-brand small{font:9px "JetBrains Mono";color:#74818e;margin-top:5px}
+footer p,footer>a{font-size:10px;color:#788593;text-decoration:none}
+.modal-backdrop{position:fixed;inset:0;z-index:20;background:#03070bd9;backdrop-filter:blur(10px);display:grid;place-items:center;padding:20px}
+.modal-backdrop[hidden]{display:none}
+.enquiry-modal{position:relative;width:min(100%,560px);max-height:90svh;overflow:auto;background:#f4f1ea;color:#111;border-radius:18px;padding:clamp(24px,5vw,42px);margin:0}
+.enquiry-modal .eyebrow{color:#42614f;font-size:10px}
+.enquiry-modal h2{font-size:clamp(2rem,5vw,3rem)}
+.modal-intro{color:#5b625e;font-size:13px;margin:12px 0 24px}
+.modal-close{position:absolute;right:20px;top:15px;border:0;background:none;font-size:28px;cursor:pointer;color:#222}
+#enquiry-form{display:grid;gap:14px}
+#enquiry-form label{display:grid;gap:7px;font-size:12px;font-weight:600}
+#enquiry-form input,#enquiry-form select,#enquiry-form textarea{width:100%;border:1px solid #c9ccc7;border-radius:8px;background:#fff;padding:12px;font:14px Inter;color:#111;min-height:46px}
+#enquiry-form textarea{resize:vertical}
+#enquiry-form .btn{width:100%;border:0;cursor:pointer;margin-top:5px}
+.form-status{font-size:12px;color:#235c40;min-height:18px}
+.mobile-actions{display:none}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2e8b68;outline-offset:3px}
+@media(max-width:800px){
+  #bar{min-height:64px}
+  #bar nav{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px 24px;background:#0b0f14f5;flex-direction:column;align-items:stretch}
+  #bar nav.open{display:flex}
+  #bar nav a:not(.nav-cta){padding:8px 0}
+  .menu-toggle{display:block}
+  .cards{grid-template-columns:1fr}
+  .card{display:grid;grid-template-columns:minmax(110px,.8fr) 1.2fr;column-gap:16px;align-items:start}
+  .card .ph{grid-row:span 4;margin:0;min-height:150px}
+  .card .tag{margin:6px 0}
+  .card h3{font-size:19px}
+  .card p{min-height:0}
+  .card-action{grid-column:2}
+  #repair .steps,.values-grid{grid-template-columns:1fr}
+  .steps li{min-height:0}
+  .section-heading,.contact-inner{align-items:flex-start;flex-direction:column}
+  .section-aside{max-width:480px}
+  footer{flex-wrap:wrap}
+  .footer-brand{width:100%}
+}
+@media(max-width:520px){
+  .hero-title{font-size:clamp(3.2rem,15vw,5.2rem)}
+  .hero-actions{align-items:flex-start;flex-direction:column;gap:16px}
+  .hero-meta{font-size:8px;padding-top:35px!important}
+  .problem-grid{gap:7px;margin-top:30px}
+  .problem-grid span{font-size:8px;padding:8px 10px}
+  .scr{padding-top:82px;padding-bottom:82px}
+  .card{grid-template-columns:1fr}
+  .card .ph{grid-row:auto;min-height:180px;margin-bottom:12px}
+  .card-action{grid-column:auto}
+  .filter-row{gap:6px}
+  .filter{padding:9px 12px;font-size:11px}
+  .contact-section{padding-bottom:110px}
+  .mobile-actions{position:fixed;display:flex;z-index:8;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#0b0f14ed;backdrop-filter:blur(12px);gap:8px}
+  .mobile-actions a,.mobile-actions button{flex:1;display:grid;place-items:center;min-height:44px;border-radius:30px;text-decoration:none;font:600 12px Inter}
+  .mobile-actions a{background:var(--mint);color:#06110c}
+  .mobile-actions button{background:#ff5a36;color:#111;border:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+
+
+/* Real 3D keyboard showcase */
+.keyboard-showcase{background:#0d141b;padding:110px 7vw;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,1fr);gap:5vw;align-items:center;overflow:hidden}
+.keyboard-copy h2{font-size:clamp(2.6rem,5vw,5.3rem);line-height:.98;letter-spacing:-.065em;max-width:650px}
+.keyboard-copy p{color:#aab5c1;max-width:470px;line-height:1.75}
+.keyboard-viewer{height:430px;position:relative;border:1px solid #ffffff18;border-radius:20px;background:radial-gradient(ellipse at 50% 55%,#263b49 0%,#111923 55%,#0b1016 100%);overflow:hidden;touch-action:pan-y}
+.keyboard-viewer canvas{width:100%;height:100%;display:block}
+.viewer-hint{position:absolute;left:20px;bottom:18px;color:#9cabb8;font:10px "JetBrains Mono",monospace;letter-spacing:.12em;pointer-events:none}
+.keyboard-caption{display:flex;justify-content:space-between;gap:20px;margin-top:16px;color:#788896;font:10px "JetBrains Mono",monospace;letter-spacing:.1em}
+@media(max-width:800px){.keyboard-showcase{grid-template-columns:1fr;padding:80px 6vw}.keyboard-viewer{height:320px}}
+
+@media (max-width:640px){.pin{height:calc(var(--h)*.6vh + 40vh)}}
+@media (prefers-reduced-motion:reduce){.glitch::before,.glitch::after{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="bar">
+  <a class="brand" href="#hook" aria-label="Mickey System Link home"><span class="brand-mark">M</span><span>Mickey System Link<small>TECHNOLOGIES LTD</small></span></a>
+  <nav aria-label="Main navigation"><a href="#buy">Laptops</a><a href="#keyboard">3D showcase</a><a href="#repair">Repairs</a><a href="#proof">Why us</a><a href="#contact" class="nav-cta">Get in touch <span>↗</span></a></nav>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+</header>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+  <section id="hook" class="mid pin" style="--h:200" data-bg="#0B0F14">
+    <div class="stick"><p class="eyebrow"><span class="live-dot"></span> TECHNOLOGY, MADE PERSONAL</p><h1 class="hero-title">Every great machine <em>starts here.</em></h1><p class="hero-copy">Laptops selected with purpose. Repairs handled with care. Technology support that keeps you moving.</p><div class="hero-actions"><a class="btn g big" href="#buy">Explore laptops <span>↗</span></a><a class="text-link" href="#repair">Need a repair? <span>→</span></a></div><div class="hero-meta mono"><span>01 / BUILT AROUND YOU</span><span>SCROLL TO EXPLORE ↓</span></div></div>
+  </section>
+  <section id="pain" class="pop scr">
+    <div class="chapter-label mono">02 — THE PROBLEM</div>
+    <h2 class="glitch" data-t="Slow. Cracked. Dead battery.">Slow. Cracked. Dead battery.</h2>
+    <p class="lead">Your laptop should work as hard as you do. When it doesn't, get a clear diagnosis and a repair plan without the guesswork.</p>
+    <div class="problem-grid"><span>01 / PERFORMANCE</span><span>02 / DISPLAY & KEYBOARD</span><span>03 / POWER & BATTERY</span></div>
+  </section>
+  <section id="parts" class="blue pin" style="--h:250" data-bg="#0A1F3C">
+    <div class="stick"><p class="eyebrow mono">03 — INSIDE THE MACHINE / EXPLODED VIEW</p><h2>We know every part inside.</h2><p class="parts-copy">From the display to the smallest connection, careful work starts with understanding what is underneath.</p>
+      <ol id="plist" class="mono"><li>Display</li><li>Keyboard</li><li>Logic board</li><li>SSD storage</li><li>Battery</li></ol></div>
+  </section>
+  <section id="buy" class="mid scr">
+    <div class="chapter-label mono">04 — FIND YOUR MACHINE</div>
+    <div class="section-heading"><div><p class="eyebrow">CHOOSE WITH CONFIDENCE</p><h2>Pick your next laptop.</h2></div><p class="section-aside">Tell us what you need it for. We’ll help you find the right fit and provide a current quote.</p></div>
+    <div class="filter-row" role="group" aria-label="Filter laptop categories"><button class="filter active" data-filter="all" aria-pressed="true">All options</button><button class="filter" data-filter="study" aria-pressed="false">Study & office</button><button class="filter" data-filter="business" aria-pressed="false">Business</button><button class="filter" data-filter="power" aria-pressed="false">Creators & gaming</button></div>
+    <div class="cards">
+      <article class="card product-card" data-category="study"><div class="ph product-visual visual-one"><span>14<span class="inch">″</span></span><small>PORTABLE / EVERYDAY</small></div><span class="tag">01 / STUDY & OFFICE</span><h3>Everyday 14"</h3><p>Portable, practical performance for learning, browsing and daily work.</p><button class="card-action enquire-product" data-product="Everyday 14-inch laptop">Enquire about this laptop <span>↗</span></button></article>
+      <article class="card product-card" data-category="business"><div class="ph product-visual visual-two"><span>15<span class="inch">″</span></span><small>PRODUCTIVITY / BUSINESS</small></div><span class="tag">02 / BUSINESS</span><h3>Pro 15"</h3><p>Reliable performance for multitasking, professional work and business use.</p><button class="card-action enquire-product" data-product="Pro 15-inch laptop">Enquire about this laptop <span>↗</span></button></article>
+      <article class="card product-card" data-category="power"><div class="ph product-visual visual-three"><span>16<span class="inch">″</span></span><small>CREATIVE / HIGH PERFORMANCE</small></div><span class="tag">03 / CREATORS & GAMING</span><h3>Power 16"</h3><p>More screen and performance headroom for demanding creative workloads.</p><button class="card-action enquire-product" data-product="Power 16-inch laptop">Enquire about this laptop <span>↗</span></button></article>
+    </div>
+    <p class="disclaimer">Product categories are starting points, not fixed stock listings. Availability and pricing are confirmed on enquiry.</p>
+  </section>
+
+  <section id="keyboard" class="keyboard-showcase">
+    <div class="keyboard-copy">
+      <p class="eyebrow mono">REAL-TIME 3D PRODUCT VIEW</p>
+      <h2>Look closer at the details.</h2>
+      <p>Explore a detailed 3D model of the Razer DeathStalker keyboard. Drag to rotate it and inspect the design from different angles.</p>
+      <p class="disclaimer">3D model showcase only. This does not indicate current stock or availability.</p>
+      <div class="keyboard-caption"><span>RAZER DEATHSTALKER</span><span>INTERACTIVE MODEL</span></div>
+    </div>
+    <div class="keyboard-view-wrap">
+      <div class="keyboard-viewer" id="keyboard-viewer" aria-label="Interactive 3D Razer DeathStalker keyboard model">
+        <canvas id="keyboard-canvas"></canvas>
+        <span class="viewer-hint">DRAG TO ROTATE · SCROLL TO EXPLORE</span>
+      </div>
+    </div>
+  </section>
+  <section id="repair" class="pop scr">
+    <div class="chapter-label mono">05 — REPAIR, WITHOUT THE MYSTERY</div>
+    <div class="section-heading"><div><p class="eyebrow">A CLEAR PROCESS</p><h2>Broken? Let's get it working.</h2></div><p class="section-aside">No vague promises. Start with the symptoms, understand the diagnosis, then approve the work.</p></div>
+    <ol class="steps"><li><b>01</b><br><strong>Tell us what happened</strong><small>Share your laptop model and the issue you’re seeing.</small></li><li><b>02</b><br><strong>Get a diagnosis</strong><small>Understand the likely cause and receive a clear quote.</small></li><li><b>03</b><br><strong>Approve the repair</strong><small>Work begins after you agree to the repair plan.</small></li></ol>
+    <button class="btn o big" type="button" data-open-enquiry="repair">Start a repair enquiry <span>↗</span></button>
+  </section>
+  <section id="proof" class="blue scr">
+    <div class="chapter-label mono">06 — THE STANDARD</div><h2>Good technology service is built on clarity.</h2>
+    <div class="values-grid"><article><span>01</span><h3>Clear communication</h3><p>Know what is being checked, what it may cost and what happens next.</p></article><article><span>02</span><h3>Careful handling</h3><p>Your device and your data deserve a responsible repair process.</p></article><article><span>03</span><h3>Practical guidance</h3><p>Get help choosing, setting up and maintaining the right equipment.</p></article></div>
+    <p class="proof-note mono">NO INVENTED REVIEWS OR CLAIMS — CUSTOMER PROOF CAN BE ADDED WHEN VERIFIED.</p>
+  </section>
+  <section id="end" class="mid pin end" style="--h:150" data-bg="#0B0F14">
+    <div class="stick"><p class="eyebrow">MICKEY SYSTEM LINK TECHNOLOGIES LTD</p><h2>Your next great machine is ready.</h2><p>Let’s find the right device or get your current one back on track.</p>
+      <div class="row"><a class="btn g big" href="#buy">Explore laptops</a><button class="btn o big" type="button" data-open-enquiry="general">Send an enquiry</button></div></div>
+  </section>
+  <section id="contact" class="contact-section">
+    <div class="chapter-label mono">07 — START A CONVERSATION</div><div class="contact-inner"><div><p class="eyebrow">WHAT CAN WE HELP WITH?</p><h2>Let's talk tech.</h2><p>Visit the business in Uyo, call the team, or create an enquiry online.</p></div><button class="btn g big" type="button" data-open-enquiry="general">Create an enquiry <span>↗</span></button></div>
+    <div class="business-contact" aria-label="Business contact details"><a href="https://www.google.com/maps/search/?api=1&query=Micky+System+Link+Tech%2C+7+Oron+Road%2C+Uyo+520102%2C+Akwa+Ibom%2C+Nigeria" target="_blank" rel="noopener"><small>Find us · Google Maps</small><strong>7 Oron Road, Uyo 520102, Akwa Ibom, Nigeria ↗</strong></a><a href="tel:+2348032956721"><small>Call the business</small><strong>+234 803 295 6721</strong></a><a href="https://wa.me/2348032956721" target="_blank" rel="noopener"><small>WhatsApp</small><strong>Message the business ↗</strong></a></div>
+  </section>
+</main>
+<footer><div class="footer-brand"><span class="brand-mark">M</span><span><strong>MICKEY SYSTEM LINK TECHNOLOGIES LTD</strong><small>LAPTOPS · REPAIRS · TECHNOLOGY SUPPORT</small></span></div><p>© <span id="year"></span> Mickey System Link Technologies LTD. All rights reserved.</p><a href="#hook">Back to top ↑</a></footer>
+<div class="modal-backdrop" id="enquiry-modal" hidden>
+  <section class="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="enquiry-title">
+    <button class="modal-close" type="button" aria-label="Close enquiry form">×</button>
+    <p class="eyebrow mono">MICKEY SYSTEM LINK / ENQUIRY</p><h2 id="enquiry-title">Tell us what you need.</h2>
+    <p class="modal-intro">Complete the details, then copy your enquiry to send it to the business.</p>
+    <form id="enquiry-form">
+      <label>Your name<input name="name" autocomplete="name" required placeholder="Enter your name"></label>
+      <label>Phone or preferred contact<input name="contact" autocomplete="tel" required placeholder="How can the team reach you?"></label>
+      <label>What do you need?
+        <select name="type" id="enquiry-type"><option value="Laptop purchase">Laptop purchase</option><option value="Laptop repair">Laptop repair</option><option value="Setup and support">Setup and support</option><option value="General enquiry">General enquiry</option></select>
+      </label>
+      <label>Device / details<textarea name="details" rows="3" placeholder="Laptop model, issue, preferred specifications or other details"></textarea></label>
+      <button class="btn g big" type="submit">Create enquiry message <span>↗</span></button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</div>
+<div class="mobile-actions"><a href="#buy">Explore laptops</a><button type="button" data-open-enquiry="repair">Repair enquiry</button></div>
+
+
+<script>
+(()=>{
+  const modal=document.getElementById('enquiry-modal');
+  const form=document.getElementById('enquiry-form');
+  const type=document.getElementById('enquiry-type');
+  const status=document.getElementById('form-status');
+  const menu=document.querySelector('#bar nav');
+  const menuBtn=document.querySelector('.menu-toggle');
+  let previousFocus=null;
+  document.getElementById('year').textContent=new Date().getFullYear();
+  function openModal(kind='general',product=''){
+    previousFocus=document.activeElement;
+    type.value=kind==='repair'?'Laptop repair':kind==='product'?'Laptop purchase':'General enquiry';
+    if(product) form.elements.details.value='I am interested in: '+product+'.';
+    modal.hidden=false;
+    document.body.style.overflow='hidden';
+    modal.querySelector('input').focus();
+  }
+  function closeModal(){
+    modal.hidden=true;document.body.style.overflow='';
+    if(previousFocus)previousFocus.focus();
+  }
+  document.querySelectorAll('[data-open-enquiry]').forEach(el=>el.addEventListener('click',()=>openModal(el.dataset.openEnquiry)));
+  document.querySelectorAll('.enquire-product').forEach(el=>el.addEventListener('click',()=>openModal('product',el.dataset.product)));
+  modal.querySelector('.modal-close').addEventListener('click',closeModal);
+  modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)closeModal()});
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const d=new FormData(form);
+    const message=[
+      'ENQUIRY — MICKEY SYSTEM LINK TECHNOLOGIES LTD',
+      'Name: '+d.get('name'),
+      'Contact: '+d.get('contact'),
+      'Request: '+d.get('type'),
+      'Details: '+(d.get('details')||'Not provided')
+    ].join('\\n');
+    try{
+      await navigator.clipboard.writeText(message);
+      status.textContent='Enquiry copied. Paste it into your preferred messaging or email app to send.';
+    }catch(err){
+      const area=document.createElement('textarea');area.value=message;area.setAttribute('readonly','');
+      area.style.position='fixed';area.style.opacity='0';document.body.appendChild(area);area.select();
+      const copied=document.execCommand('copy');area.remove();
+      status.textContent=copied?'Enquiry copied. Paste it into your preferred messaging or email app to send.':'Copy was blocked by your browser. Please select and copy the enquiry details manually.';
+    }
+  });
+  document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false')});
+    btn.classList.add('active');btn.setAttribute('aria-pressed','true');
+    document.querySelectorAll('.product-card').forEach(card=>card.hidden=btn.dataset.filter!=='all'&&card.dataset.category!==btn.dataset.filter);
+  }));
+  menuBtn.addEventListener('click',()=>{
+    const open=menu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+  });
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
+})();
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const R=THREE,cv=document.getElementById('c'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rr=new R.WebGLRenderer({canvas:cv,antialias:true,alpha:true});rr.setPixelRatio(Math.min(devicePixelRatio,1.6));rr.outputEncoding=R.sRGBEncoding;
+const sc=new R.Scene(),cam=new R.PerspectiveCamera(35,1,.1,100);
+sc.add(new R.HemisphereLight(0xffffff,0x223344,1.1));const dl=new R.DirectionalLight(0xffffff,.9);dl.position.set(3,5,4);sc.add(dl);
+const M=(c,e)=>new R.MeshStandardMaterial({color:c,metalness:.55,roughness:.35,emissive:e||0});
+const B=(w,h,d,m)=>new R.Mesh(new R.BoxGeometry(w,h,d),m);
+const lap=new R.Group();sc.add(lap);
+lap.add(B(3,.12,2,M(0x8a94a3)));
+const scrM=M(0x05080c,0x3df5a8);scrM.emissiveIntensity=0;
+const hinge=new R.Group();hinge.position.set(0,.08,-1);lap.add(hinge);
+const lid=B(3,.07,2,M(0x9aa4b2));lid.position.set(0,.035,1);hinge.add(lid);
+const scr=B(2.7,.01,1.7,scrM);scr.position.set(0,-.005,1);hinge.add(scr);
+const kb=B(2.6,.03,.85,M(0x1a1f26)),board=B(2.2,.04,1.2,M(0x1d6b4f)),ssd=B(.6,.04,.25,M(0x2e5bff)),bat=B(2.4,.06,.6,M(0x333a44));
+const parts=[[hinge,[0,.08,-1],[0,1.3,-.6]],[kb,[0,.075,-.2],[0,.9,.6]],[board,[0,.02,0],[-1.8,.2,0]],[ssd,[.7,.02,.4],[2,.5,.5]],[bat,[0,-.02,.55],[0,-1.1,.9]]];
+parts.slice(1).forEach(p=>lap.add(p[0]));
+const S=document.querySelectorAll.bind(document),hook=S('#hook')[0],partsEl=S('#parts')[0],end=S('#end')[0],proof=S('#proof')[0],bar=S('#bar')[0],lis=S('#plist li');
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=t=>t*t*(3-2*t),L=(a,b,t)=>a+(b-a)*t;
+const prog=el=>cl((scrollY-el.offsetTop)/(Math.max(1,el.offsetHeight-innerHeight)));
+const live=el=>{const r=el.getBoundingClientRect();return r.top<innerHeight*.5&&r.bottom>innerHeight*.5};
+function size(){rr.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
+function setCam(x,y,z,lx,ly,lz){const k=cam.aspect<1?1.7:1;cam.position.set(x*k,y,z*k);cam.lookAt(lx,ly,lz)}
+function explode(e){parts.forEach(([m,h,o])=>m.position.set(h[0]+o[0]*e,h[1]+o[1]*e,h[2]+o[2]*e))}
+function frame(){
+  let vis=0;explode(0);lap.rotation.y=0;scrM.emissiveIntensity=0;
+  if(live(hook)){vis=1;const p=rm?.45:prog(hook),open=ss(cl(p/.45)),dive=ss(cl((p-.5)/.5));
+    hinge.rotation.x=-1.9*open;scrM.emissiveIntensity=open*.6+dive;
+    setCam(L(0,0,dive),L(2.4,1,dive),L(6.5,-.4,dive),0,L(.9,1,dive),L(0,-1.4,dive));vis=1-cl((p-.9)/.1);}
+  else if(live(partsEl)){vis=1;const p=rm?.4:prog(partsEl),e=ss(cl(Math.min(p/.4,(1-p)/.25)));
+    hinge.rotation.x=-1.9;explode(e);lap.rotation.y=rm?.5:p*1.4-.3;scrM.emissiveIntensity=.4;
+    setCam(3.2,3.4,6,0,1.1,0);lis.forEach((li,i)=>li.classList.toggle('on',e>.5&&i===Math.min(4,Math.floor(p*6.5)-1)));}
+  else if(live(end)){vis=1;const p=rm?0:prog(end);hinge.rotation.x=-1.9*(1-ss(cl(p/.6)));scrM.emissiveIntensity=.6*(1-p);setCam(0,2.4,6.5,0,1.2,0);}
+  cv.style.opacity=vis;
+  const act=[hook,partsEl,end].find(live);if(act)document.body.style.background=act.dataset.bg;
+  bar.classList.toggle('show',scrollY>proof.offsetTop-innerHeight*.5);
+  if(vis>0)rr.render(sc,cam);requestAnimationFrame(frame);
+}
+addEventListener('resize',size);size();frame();
+})();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+<script>
+(()=>{
+ const host=document.getElementById('keyboard-viewer'),canvas=document.getElementById('keyboard-canvas');
+ if(!host||!window.THREE||!THREE.OBJLoader)return;
+ const scene=new THREE.Scene();
+ const camera=new THREE.PerspectiveCamera(34,1,.1,100);
+ camera.position.set(0,3.2,8.4);
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.outputEncoding=THREE.sRGBEncoding;
+ scene.add(new THREE.HemisphereLight(0xffffff,0x24303b,1.65));
+ const key=new THREE.DirectionalLight(0xffffff,2.1);key.position.set(4,7,5);scene.add(key);
+ const rim=new THREE.PointLight(0x39e6aa,1.2,20);rim.position.set(-4,2,-3);scene.add(rim);
+ const modelRoot=new THREE.Group();scene.add(modelRoot);
+ let model=null,drag=false,lastX=0,lastY=0,targetX=-.22,targetY=-.35,zoom=8.4;
+ const loader=new THREE.OBJLoader();
+ loader.load('./assets/razer-deathstalker/razer-deathstalker.obj',obj=>{
+   const box=new THREE.Box3().setFromObject(obj),center=box.getCenter(new THREE.Vector3());
+   obj.position.sub(center);
+   const size=box.getSize(new THREE.Vector3()),scale=5.1/Math.max(size.x,size.z);
+   obj.scale.setScalar(scale);
+   obj.traverse(child=>{
+     if(child.isMesh){
+       child.material=new THREE.MeshStandardMaterial({color:0x303943,metalness:.48,roughness:.36});
+       child.castShadow=true;child.receiveShadow=true;
+     }
+   });
+   model=obj;modelRoot.add(model);
+ },undefined,err=>{host.insertAdjacentHTML('beforeend','<span class="viewer-hint">3D MODEL COULD NOT LOAD — CHECK CONNECTION</span>');});
+ function resize(){const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+ function down(e){drag=true;lastX=e.clientX;lastY=e.clientY;host.setPointerCapture(e.pointerId)}
+ function move(e){if(!drag)return;targetY+=(e.clientX-lastX)*.008;targetX+=(e.clientY-lastY)*.006;targetX=Math.max(-1.05,Math.min(.6,targetX));lastX=e.clientX;lastY=e.clientY}
+ function up(){drag=false}
+ host.addEventListener('pointerdown',down);host.addEventListener('pointermove',move);host.addEventListener('pointerup',up);host.addEventListener('pointercancel',up);
+ host.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(6,Math.min(12,zoom+e.deltaY*.008))},{passive:false});
+ function animate(){requestAnimationFrame(animate);if(model){modelRoot.rotation.x+=(targetX-modelRoot.rotation.x)*.08;modelRoot.rotation.y+=(targetY-modelRoot.rotation.y)*.08;if(!drag)targetY+=.0015}camera.position.z+=(zoom-camera.position.z)*.08;renderer.render(scene,camera)}
+ new ResizeObserver(resize).observe(host);resize();animate();
+})();
+</script>
+
+</body>
+</html>
